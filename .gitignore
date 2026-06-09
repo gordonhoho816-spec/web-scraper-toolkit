@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# generated example outputs
+/books.csv
+/books.xlsx
+/books.json
